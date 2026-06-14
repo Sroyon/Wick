@@ -1,0 +1,17 @@
+app:
+  title: "Aroma & Wick — Virtual Sales Assistant"
+  theme:
+    primary_color: "#8B4513"
+    background_color: "#FFF8F0"
+    font: "serif"
+
+llm:
+  enabled: false
+  provider: "ollama"
+  model: "phi3:mini"
+  endpoint: "http://localhost:11434"
+  fallback_message: "I'm not sure about that, but I can connect you with our team!"
+
+analytics:
+  mock_history_days: 30
+  log_file: "data/analytics_log.json"
